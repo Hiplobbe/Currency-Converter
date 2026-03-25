@@ -34,6 +34,6 @@ build/
 
 ### VS Code ###
 .vscode/
+/src/main/resources/application.properties
 /mvnw
 /mvnw.cmd
-/src/main/resources/application.properties
